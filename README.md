@@ -8,7 +8,7 @@
 
 ## Who Am I?
 
-I am a Data Science and Machine Learning student focused on building practical, real-world AI solutions.
+I am a Data Science and Machine Learning Engineer focused on building practical, real-world AI solutions.
 I enjoy working with datasets, discovering patterns, and turning insights into intelligent applications.
 
 My goal is not only to analyze data but to build systems that make decisions based on it.
