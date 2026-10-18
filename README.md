@@ -1,8 +1,8 @@
-# Kareem Muhammed 👋
+# Kareem Muhammed 
 
-🎓 Computer & Control Engineering Student – El Shorouk Academy
-📍 Cairo, Egypt
-🤖 Data Science & Machine Learning Enthusiast
+ Computer & Control Engineering Student – El Shorouk Academy
+ Cairo, Egypt
+ Data Science & Machine Learning Enthusiast
 
 ---
 
