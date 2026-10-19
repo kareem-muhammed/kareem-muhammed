@@ -13,8 +13,6 @@ I enjoy working with datasets, discovering patterns, and turning insights into i
 
 My goal is not only to analyze data but to build systems that make decisions based on it.
 
-Currently seeking a **Data Analyst / Machine Learning Internship**.
-
 ---
 
 ## What I Do
